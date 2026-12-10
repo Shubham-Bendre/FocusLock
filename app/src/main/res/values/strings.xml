@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FocusLock</string>
+    <string name="accessibility_description">Detects when selected distracting apps are opened during your FocusLock schedule and displays a blocking screen.</string>
+</resources>
